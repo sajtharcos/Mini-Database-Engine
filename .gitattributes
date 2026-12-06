@@ -1,0 +1,12 @@
+# Normalize line endings: store LF in the repository, check out natively.
+* text=auto eol=lf
+
+*.cpp text
+*.h   text
+*.txt text
+*.md  text
+*.yml text
+
+# Windows-only scripts keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
